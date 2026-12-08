@@ -45,15 +45,8 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .title-group h1 {
-      margin: 0;
-      font-size: 1.15rem;
-    }
-    .title-group p {
-      margin: 2px 0 0;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
+    .title-group h1 { margin: 0; font-size: 1.15rem; }
+    .title-group p { margin: 2px 0 0; font-size: 0.82rem; color: var(--muted); }
     .timer-box {
       display: flex;
       align-items: center;
@@ -66,11 +59,7 @@
       color: var(--primary);
       font-variant-numeric: tabular-nums;
     }
-    .timer-box.urgent {
-      background: var(--danger-bg);
-      border-color: #fecaca;
-      color: var(--danger);
-    }
+    .timer-box.urgent { background: var(--danger-bg); border-color: #fecaca; color: var(--danger); }
     .btn {
       border: 1px solid var(--border);
       background: var(--card);
@@ -83,17 +72,9 @@
       transition: all 0.15s;
     }
     .btn:hover { background: #f8fafc; }
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-    }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
     .btn-primary:hover { background: var(--primary-hover); }
-    .btn-success {
-      background: var(--success);
-      color: #fff;
-      border-color: var(--success);
-    }
+    .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
     .btn-success:hover { background: #15803d; }
     .btn-sm { padding: 5px 10px; font-size: 0.82rem; }
     .container {
@@ -144,16 +125,8 @@
       font-weight: 600;
       font-size: 0.8rem;
     }
-    .question-text {
-      font-size: 1.08rem;
-      font-weight: 600;
-      margin: 0 0 18px;
-    }
-    .options {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .question-text { font-size: 1.08rem; font-weight: 600; margin: 0 0 18px; }
+    .options { display: flex; flex-direction: column; gap: 10px; }
     .option-item {
       display: flex;
       align-items: flex-start;
@@ -166,15 +139,8 @@
       background: #fff;
     }
     .option-item:hover { border-color: #93c5fd; background: #f8fafc; }
-    .option-item.selected {
-      border-color: var(--primary);
-      background: #eff6ff;
-    }
-    .option-prefix {
-      font-weight: 700;
-      color: var(--primary);
-      min-width: 24px;
-    }
+    .option-item.selected { border-color: var(--primary); background: #eff6ff; }
+    .option-prefix { font-weight: 700; color: var(--primary); min-width: 24px; }
     .nav-actions {
       display: flex;
       justify-content: space-between;
@@ -201,43 +167,396 @@
       cursor: pointer;
       text-align: center;
     }
-    .num-btn.answered {
-      background: #dbeafe;
-      border-color: #93c5fd;
-      color: #1e40af;
-    }
-    .num-btn.active {
-      outline: 2px solid var(--primary);
-      outline-offset: 1px;
-    }
-    .legend {
-      display: flex;
-      gap: 12px;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 10px;
-    }
-    .dot {
-      display: inline-block;
-      width: 10px;
-      height: 10px;
-      border-radius: 3px;
-      margin-right: 4px;
-      vertical-align: middle;
-    }
-    .result-view {
-      max-width: 900px;
-      margin: 16px auto;
-      padding: 0 16px 60px;
-    }
-    .score-banner {
-      text-align: center;
-      padding: 24px;
-      border-radius: 12px;
-      margin-bottom: 18px;
-    }
+    .num-btn.answered { background: #dbeafe; border-color: #93c5fd; color: #1e40af; }
+    .num-btn.active { outline: 2px solid var(--primary); outline-offset: 1px; }
+    .legend { display: flex; gap: 12px; font-size: 0.78rem; color: var(--muted); margin-top: 10px; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: middle; }
+    .result-view { max-width: 900px; margin: 16px auto; padding: 0 16px 60px; }
+    .score-banner { text-align: center; padding: 24px; border-radius: 12px; margin-bottom: 18px; }
     .score-banner.pass { background: var(--success-bg); border: 1px solid #86efac; }
     .score-banner.fail { background: var(--danger-bg); border: 1px solid #fca5a5; }
     .score-big { font-size: 2.2rem; font-weight: 800; margin: 6px 0; }
-    .stats-row {
-      display
+    .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+    .stat-box { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px; text-align: center; }
+    .stat-box strong { display: block; font-size: 1.3rem; }
+    .review-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+    .review-card.wrong { border-left: 4px solid var(--danger); }
+    .review-card.correct { border-left: 4px solid var(--success); }
+    .ans-tag { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; margin-right: 6px; }
+    .ans-tag.ok { background: var(--success-bg); color: var(--success); }
+    .ans-tag.no { background: var(--danger-bg); color: var(--danger); }
+    .hidden { display: none !important; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 60;
+      padding: 16px;
+    }
+    .modal-box { background: #fff; border-radius: 12px; padding: 20px; max-width: 400px; width: 100%; }
+    .mobile-drawer-btn { display: none; }
+    @media (max-width: 860px) { .mobile-drawer-btn { display: inline-block; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="title-group">
+        <h1>AI 認證互動模擬考</h1>
+        <p>共 126 題完整題庫 · 每次隨機抽 50 題 · 每題 2 分（70 分及格）</p>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <div id="timerBox" class="timer-box">⏱ <span id="timerText">40:00</span></div>
+        <button id="pauseBtn" class="btn btn-sm" onclick="togglePause()">暫停</button>
+        <button id="drawerBtn" class="btn btn-sm mobile-drawer-btn" onclick="openSidebar()">題號卡</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="examView" class="container">
+    <section class="card">
+      <div class="meta-bar">
+        <div>
+          <strong id="qProgress">第 1 / 50 題</strong>
+          <span id="qChapter" class="badge" style="margin-left:6px;">第一章</span>
+          <span id="qOrigId" style="margin-left:6px;">原題號：1-01</span>
+        </div>
+        <div id="answeredCount">已作答：0 / 50 題</div>
+      </div>
+
+      <p id="questionText" class="question-text">載入題目中...</p>
+      <div id="optionsList" class="options"></div>
+
+      <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <span style="font-size:0.82rem; color:var(--muted);">提示：作答期間不會顯示答案與解析，交卷後統一公布。</span>
+        <button class="btn btn-sm" onclick="clearCurrentAnswer()">清除本題選項</button>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn" id="prevBtn" onclick="goQuestion(currentIndex - 1)">← 上一題</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn" onclick="confirmReset()">重新抽題</button>
+          <button class="btn btn-success" onclick="openSubmitModal()">交卷算分</button>
+        </div>
+        <button class="btn btn-primary" id="nextBtn" onclick="goQuestion(currentIndex + 1)">下一題 →</button>
+      </div>
+    </section>
+
+    <aside id="sidebar" class="sidebar" onclick="if(event.target===this) closeSidebar()">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong>題號快速跳轉（50 題）</strong>
+          <button class="btn btn-sm mobile-drawer-btn" onclick="closeSidebar()">關閉</button>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#dbeafe;border:1px solid #93c5fd;"></i>已作答</span>
+          <span><i class="dot" style="background:#fff;border:1px solid #e2e8f0;"></i>未作答</span>
+        </div>
+        <div id="numberGrid" class="grid-numbers"></div>
+        <div style="margin-top:16px; display:flex; flex-direction:column; gap:8px;">
+          <button class="btn btn-success" onclick="openSubmitModal()">完成作答並交卷</button>
+          <button class="btn" onclick="confirmReset()">重新抽題／開始新測驗</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <section id="resultView" class="result-view hidden">
+    <div id="scoreBanner" class="score-banner pass">
+      <div id="passStatus" style="font-weight:700; font-size:1.1rem;">測驗結果</div>
+      <div id="scoreBig" class="score-big">0 / 100 分</div>
+      <div>合格標準：70 分（每題 2 分，共 50 題）</div>
+      <div style="margin-top:14px;">
+        <button class="btn btn-primary" onclick="startNewExam()">重新抽題／開始新測驗</button>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box"><span style="color:var(--muted);font-size:0.85rem;">答對題數</span><strong id="statCorrect" style="color:var(--success);">0</strong></div>
+      <div class="stat-box"><span style="color:var(--muted);font-size:0.85rem;">答錯題數</span><strong id="statWrong" style="color:var(--danger);">0</strong></div>
+      <div class="stat-box"><span style="color:var(--muted);font-size:0.85rem;">未作答題數</span><strong id="statBlank" style="color:var(--warn);">0</strong></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <h2 style="margin:0; font-size:1.1rem;">逐題答案與檢討</h2>
+        <div style="display:flex; gap:8px;">
+          <button id="filterAllBtn" class="btn btn-sm btn-primary" onclick="renderReview('all')">全部題目（50）</button>
+          <button id="filterWrongBtn" class="btn btn-sm" onclick="renderReview('wrong')">只看錯題／未答題</button>
+        </div>
+      </div>
+      <div id="reviewList"></div>
+    </div>
+  </section>
+
+  <div id="submitModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3 style="margin-top:0;">確定要交卷嗎？</h3>
+      <p id="submitSummary" style="color:var(--muted); font-size:0.92rem;">交卷後將立即計算成績並公布所有題目的正確答案。</p>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
+        <button class="btn" onclick="closeSubmitModal()">繼續作答</button>
+        <button class="btn btn-success" onclick="submitExam()">確認交卷</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const QUESTION_BANK = [{"id": "1-01", "ch": "第一章", "q": "科學家在 1950 年代提出了一種測試機器是否具智慧的方式：若機器所表現的行為無法辨識出其身分，則稱這台機器具有智慧。此測試的名稱為下列哪一項？", "opts": ["圖靈（Turing）測試", "歐拉（Euler）測試", "高斯（Gauss）測試", "范紐曼（Von Neumann）測試"], "ans": "圖靈（Turing）測試"}, {"id": "1-02", "ch": "第一章", "q": "在 1980 年代，名為專家系統的人工智慧程序開始被許多公司所採用。請問專家系統的主要概念為下列哪一項？", "opts": ["模仿專家對特定的問題進行學習的系統，主要元件為機器學習模組", "針對特定專業領域的問題進行回答，主要元件為知識庫與專家系統的規則", "能夠比專家表現更好的人工智慧，主要元件為機器學習模組與推理機", "針對廣泛領域的問題進行回答的人工智慧，主要元件為知識庫與機器學習模組"], "ans": "針對特定專業領域的問題進行回答，主要元件為知識庫與專家系統的規則"}, {"id": "1-03", "ch": "第一章", "q": "電腦科學家對人工智慧的智慧等級進行了數個分類。其中，若人工智慧能夠達到模仿人類解決特定問題的功能，則此人工智慧屬於下列哪一項？", "opts": ["強人工智慧", "弱人工智慧", "混合式人工智慧", "仿生式人工智慧"], "ans": "弱人工智慧"}, {"id": "1-04", "ch": "第一章", "q": "由於機器學習需要大量的訓練資料來訓練其模型，因此收集資料是一件非常重要的事情。下列哪一項是可以讓我們方便收集大量資料的技術？", "opts": ["支援複雜運算的硬體", "雲端服務及網際網路的普及", "雲端軟體技術的進步", "人工智慧理論的突破"], "ans": "雲端服務及網際網路的普及"}, {"id": "1-05", "ch": "第一章", "q": "下列哪一項可以讓模型更快速地處理大量資料？", "opts": ["具有快速處理資料的硬體", "網際網路的發達", "資料來源的多樣性", "資料庫技術的進步"], "ans": "具有快速處理資料的硬體"}, {"id": "1-06", "ch": "第一章", "q": "現代所稱的人工智慧其實是由許多計算技術所組成的統稱。下列哪一項不屬於人工智慧領域中知名的計算技術？", "opts": ["機器學習（Machine Learning）", "演化計算（Evolutionary Computation）", "資料探勘（Data Mining）", "雲端運算（Cloud Computing）"], "ans": "雲端運算（Cloud Computing）"}, {"id": "1-07", "ch": "第一章", "q": "下列哪一項對深度學習模型的敘述是錯誤的？", "opts": ["深度學習是由許多神經元所組成", "深度學習主要的學習任務就是在學習神經網路要有幾層", "深度學習可以執行分類任務", "深度學習可以執行預測任務"], "ans": "深度學習主要的學習任務就是在學習神經網路要有幾層"}, {"id": "1-08", "ch": "第一章", "q": "深度學習模型通常使用下列哪一項結構？", "opts": ["二次方程", "決策樹（Decision Tree）", "神經網路", "支持向量機（SVM）"], "ans": "神經網路"}, {"id": "1-09", "ch": "第一章", "q": "1970 年代初，人工智慧首次遇到瓶頸，很多當代最厲害的人工智慧都只能解決某些問題中最簡單的部分，使得許多人對於人工智慧的成效感到失望。其原因不包含下列哪一項？", "opts": ["基礎理論的不完備", "許多問題的計算複雜度成指數成長", "許多倫理道德的問題讓大家懼怕人工智慧", "硬體計算能力不夠強"], "ans": "許多倫理道德的問題讓大家懼怕人工智慧"}, {"id": "1-10", "ch": "第一章", "q": "電腦科學家對人工智慧的智慧等級進行了數個分類。其中，若人工智慧能夠達到與人具有相同的自主能力，也就是喜怒哀樂的能力，則此人工智慧屬於下列哪一項？", "opts": ["強人工智慧", "弱人工智慧", "混合式人工智慧", "仿生式人工智慧"], "ans": "強人工智慧"}, {"id": "1-11", "ch": "第一章", "q": "根據不同的服務，雲端運算分成 IaaS、SaaS、PaaS。請問 Google 的線上文件協作屬於下列哪一種？", "opts": ["IaaS（Infrastructure as a Service）", "SaaS（Software as a Service）", "PaaS（Platform as a Service）", "IaaS、SaaS、PaaS 皆有"], "ans": "SaaS（Software as a Service）"}, {"id": "1-12", "ch": "第一章", "q": "Amazon EC2 藉由提供 Web 服務的方式讓使用者可以彈性地執行自己的 Amazon 機器映像檔，並在這個虛擬機器上運行任何想要的軟體或應用程式。請問此種雲端服務屬於下列哪一項？", "opts": ["IaaS（Infrastructure as a Service）", "SaaS（Software as a Service）", "PaaS（Platform as a Service）", "IaaS、SaaS、PaaS 皆有"], "ans": "IaaS（Infrastructure as a Service）"}, {"id": "1-13", "ch": "第一章", "q": "在 Google Cloud Platform（GCP）上 Google APP Engine 的環境中，使得使用者不需要維護伺服器，只需將網路應用程式上傳，其他使用者即可使用該應用程式提供之服務。Google APP Engine 屬於下列哪一項？", "opts": ["IaaS（Infrastructure as a Service）", "SaaS（Software as a Service）", "PaaS（Platform as a Service）", "IaaS、SaaS、PaaS 皆有"], "ans": "PaaS（Platform as a Service）"}, {"id": "1-14", "ch": "第一章", "q": "某公司在創立初期由於成本因素，選擇了 Google Cloud Platform（GCP）來建立該公司的系統架構，並且部署該公司的服務在其上進行營運。請問，Google Cloud Platform 屬於下列哪一種？", "opts": ["公有雲（Public Cloud）", "私有雲（Private Cloud）", "社群雲（Community Cloud）", "混合雲（Hybrid Cloud）"], "ans": "公有雲（Public Cloud）"}, {"id": "1-15", "ch": "第一章", "q": "許多學校單位自行擁有機房並且架設自己的雲端平台，且具有自己的資訊管理人員來管理。為了因應校內學生以及職員辦公的需要，這種雲端平台提供了相對應的服務，請問這種作法屬於下列哪一種？", "opts": ["公有雲（Public Cloud）", "私有雲（Private Cloud）", "社群雲（Community Cloud）", "混合雲（Hybrid Cloud）"], "ans": "私有雲（Private Cloud）"}, {"id": "1-16", "ch": "第一章", "q": "許多大的公司有自己的機房，並在其機房架設雲端平台來進行對內或對外的服務的營運。另外，同時也租用了類似 Google Cloud Platform（GCP）的雲端系統來應付需求增加時的流量。請問此種架構屬於下列哪一種？", "opts": ["公有雲（Public Cloud）", "私有雲（Private Cloud）", "社群雲（Community Cloud）", "混合雲（Hybrid Cloud）"], "ans": "混合雲（Hybrid Cloud）"}, {"id": "1-17", "ch": "第一章", "q": "雲端運算技術能將資源（CPU、硬體、記憶體、機器）自由且彈性地依照使用者需求分配。使用者可要求 10 個運算單元，每個運算單元各是 2 組 CPU、38G 的 RAM 及 2T 的硬碟，請問下列哪一項技術可達成該功能？", "opts": ["虛擬化技術", "分散式運算技術", "最佳化技術", "互動式技術"], "ans": "虛擬化技術"}, {"id": "1-18", "ch": "第一章", "q": "下列哪一個系統在 1997 年擊敗西洋棋世界冠軍卡斯帕洛夫？", "opts": ["Deep Blue", "AlphaGo", "Watson", "Project Debater"], "ans": "Deep Blue"}, {"id": "1-19", "ch": "第一章", "q": "大數據 4V 特性中，請問「Facebook 需要從每天產生的 130TB 的 log 中作分析」現象是 4V 中的下列哪一種？", "opts": ["Volume", "Velocity", "Variety", "Veracity"], "ans": "Volume"}, {"id": "1-20", "ch": "第一章", "q": "大數據 4V 特性中，請問「Google 平均每秒處理 40000 個查詢」現象是 4V 中的下列哪一種？", "opts": ["Volume", "Velocity", "Variety", "Veracity"], "ans": "Velocity"}, {"id": "1-21", "ch": "第一章", "q": "大數據 4V 特性中，請問「Instagram 要從文字、照片、影片、限時動態中分析目前大家最關注的主題」現象是 4V 中的下列哪一種？", "opts": ["Volume", "Velocity", "Variety", "Veracity"], "ans": "Variety"}, {"id": "1-22", "ch": "第一章", "q": "問答機器人屬於下列哪一種人工智慧的應用領域？", "opts": ["影像處理", "自然語言處理（NLP）", "數據處理", "圖像處理"], "ans": "自然語言處理（NLP）"}, {"id": "1-23", "ch": "第一章", "q": "在人工智慧領域中，「監督學習（Supervised Learning）」是指下列哪一項？", "opts": ["無需標註數據的學習", "使用已標註數據的學習", "在真實環境中學習", "無需數據的學習"], "ans": "使用已標註數據的學習"}, {"id": "1-24", "ch": "第一章", "q": "AlphaGo 在圍棋比賽中成功擊敗人類主要是奠基於下列哪一種技術的突破？", "opts": ["支持向量機（SVM）", "深度強化學習", "迴歸分析", "知識圖譜"], "ans": "深度強化學習"}, {"id": "1-25", "ch": "第一章", "q": "下列哪一個系統曾與節目主持人進行現場辯論比賽？", "opts": ["Deep Blue", "AlphaGo", "Watson", "Project Debater"], "ans": "Project Debater"}, {"id": "1-26", "ch": "第一章", "q": "知名的深度學習框架 TensorFlow 是由下列哪一個公司推出？", "opts": ["Microsoft", "Meta", "OpenAI", "Google"], "ans": "Google"}, {"id": "1-27", "ch": "第一章", "q": "在自然語言處理（NLP）中，下列哪一個技術用於讓計算機理解文本的含義？", "opts": ["物聯網", "詞嵌入", "錯誤檢查", "程式碼優化"], "ans": "詞嵌入"}, {"id": "1-28", "ch": "第一章", "q": "GPT-3 是由下列哪一個公司開發？", "opts": ["Microsoft", "Meta", "OpenAI", "Google"], "ans": "OpenAI"}, {"id": "1-29", "ch": "第一章", "q": "現在有許多企業開始進行與人工智慧有關的業務。籌組企業人工智慧團隊時，最典型的角色不包含下列哪一項？", "opts": ["機器學習科學家（Machine Learning Scientist）", "資料科學家（Data Scientist）", "銷售人員（Sales）", "軟體工程師（Software Engineer）"], "ans": "銷售人員（Sales）"}, {"id": "1-30", "ch": "第一章", "q": "人工智慧在醫療診斷中最常見的應用是下列哪一項？", "opts": ["病歷管理", "影像識別", "財務分析", "知識管理"], "ans": "影像識別"}, {"id": "1-31", "ch": "第一章", "q": "自動駕駛技術最依賴下列哪一種 AI 技術？", "opts": ["自然語言處理（NLP）", "電腦視覺", "機器學習", "量子計算"], "ans": "電腦視覺"}, {"id": "1-32", "ch": "第一章", "q": "下列哪一項不是 AI 技術對金融行業的幫助？", "opts": ["縮短交易時間", "提高風險評估精度", "自動化報告生成", "增加資金流動"], "ans": "增加資金流動"}, {"id": "1-33", "ch": "第一章", "q": "「黑箱」問題在人工智慧模型中指的是下列哪一項？", "opts": ["數據隱私與保護的挑戰", "模型的運作和決策過程缺乏可解釋性和透明度", "訓練數據的品質不足以支持模型有效學習", "計算資源不足以進行充分的模型訓練"], "ans": "模型的運作和決策過程缺乏可解釋性和透明度"}, {"id": "1-34", "ch": "第一章", "q": "在人工智慧的倫理討論中，下列哪一項為最重要的議題之一？", "opts": ["如何提升計算效率", "如何有效保護用戶的隱私", "如何增加模型的複雜性", "如何擴展人工智慧的應用領域"], "ans": "如何有效保護用戶的隱私"}, {"id": "1-35", "ch": "第一章", "q": "在人工智慧的發展歷程中，「AI 冬天」是指下列哪一項時期？", "opts": ["投資減少和對技術期望過高導致的冷淡期", "重大技術突破後的快速發展期", "AI 技術廣泛應用的興起時期", "僅限於學術界的研究增長期"], "ans": "投資減少和對技術期望過高導致的冷淡期"}, {"id": "1-36", "ch": "第一章", "q": "在 AI 系統的應用中，「可解釋性」最主要是指下列哪一項？", "opts": ["系統在執行任務時的運行速度與效率", "模型預測結果的準確性和可靠性", "用戶能夠理解 AI 模型作出決策的過程", "數據的可用性和擷取難易程度"], "ans": "用戶能夠理解 AI 模型作出決策的過程"}, {"id": "2-01", "ch": "第二章", "q": "請問下列哪一種不為常見電腦視覺技術的應用之一？", "opts": ["停車場用的車牌辨識系統", "YouTube的自動字幕產生器", "無人商店自動結帳", "iPhone上的Face ID"], "ans": "YouTube的自動字幕產生器"}, {"id": "2-02", "ch": "第二章", "q": "請問下列哪一項不為目前人工智慧應用在醫療領域上的案例？", "opts": ["接收醫療用的各種感應器的訊息來重建醫療影像", "解讀病人的X光片判斷是否罹患肺炎", "人工智慧系統給出癌症判斷以及治療建議", "供醫生參考之雲端用藥系統"], "ans": "供醫生參考之雲端用藥系統"}, {"id": "2-03", "ch": "第二章", "q": "在自動駕駛中，下列哪一項演算法最常用於檢測道路上的行人？", "opts": ["支持向量機（SVM）", "卷積神經網路（CNN）", "遞迴神經網路（RNN）", "K-最近鄰（KNN）"], "ans": "卷積神經網路（CNN）"}, {"id": "2-04", "ch": "第二章", "q": "在自動駕駛領域中，深度學習的卷積神經網路（CNN）主要用於下列哪一項？", "opts": ["自動生成路徑規劃", "分析和辨識攝影機拍攝的圖像", "處理語音命令", "優化燃料消耗"], "ans": "分析和辨識攝影機拍攝的圖像"}, {"id": "2-05", "ch": "第二章", "q": "AI在醫療診斷中應用廣泛，其中深度學習的「過擬合」（Overfitting）問題對產業有下列哪一項潛在影響？", "opts": ["提高模型對新型疾病的應對能力", "降低模型對未見數據的泛化能力，導致診斷錯誤", "增強模型對新型疾病的應對能力", "提高數據處理速度"], "ans": "降低模型對未見數據的泛化能力，導致診斷錯誤"}, {"id": "2-06", "ch": "第二章", "q": "請問下列的技術中，下列哪一項不為自駕車中重要研究議題之一？", "opts": ["各種感測器技術", "交通符號辨識", "自駕車定位系統", "物體偵測技術"], "ans": "自駕車定位系統"}, {"id": "2-07", "ch": "第二章", "q": "在AI產業中，下列哪一項技術領域最常用來進行圖像識別？", "opts": ["強化學習（RL）", "自然語言處理（NLP）", "卷積神經網路（CNN）", "生成對抗網路（GAN）"], "ans": "卷積神經網路（CNN）"}, {"id": "2-08", "ch": "第二章", "q": "下列哪一種技術是現代語音助理（如Siri和Alexa）背後的核心技術？", "opts": ["支持向量機（SVM）", "自然語言處理（NLP）", "強化學習（RL）", "深度強化學習（DRL）"], "ans": "自然語言處理（NLP）"}, {"id": "2-09", "ch": "第二章", "q": "下列哪一種神經網路結構最常用於自然語言處理（NLP）任務？", "opts": ["卷積神經網路（CNN）", "遞迴神經網路（RNN）", "自組織映射（SOM）", "支持向量機（SVM）"], "ans": "遞迴神經網路（RNN）"}, {"id": "2-10", "ch": "第二章", "q": "自注意力機制在下列哪一項神經網路架構中產生關鍵作用？", "opts": ["卷積神經網路（CNN）", "遞迴神經網路（RNN）", "Transformer", "生成對抗網路（GAN）"], "ans": "Transformer"}, {"id": "2-11", "ch": "第二章", "q": "下列哪一項AI技術最適合用於圖像生成任務？", "opts": ["決策樹（Decision Tree）", "生成對抗網路（GAN）", "支持向量機（SVM）", "強化學習（RL）"], "ans": "生成對抗網路（GAN）"}, {"id": "2-12", "ch": "第二章", "q": "AI產業中，下列哪一種學習模式更適合用於解決無標籤數據的問題？", "opts": ["監督學習（Supervised Learning）", "半監督學習", "無監督學習（Unsupervised Learning）", "強化學習（RL）"], "ans": "無監督學習（Unsupervised Learning）"}, {"id": "2-13", "ch": "第二章", "q": "AI 在醫療影像中的應用，通常使用下列哪一種演算法來進行醫學圖像的分割？", "opts": ["K-均值聚類", "U-Net", "隨機森林（Random Forest）", "主成分分析（PCA）"], "ans": "U-Net"}, {"id": "2-14", "ch": "第二章", "q": "隨著人工智慧（AI）與物聯網（IoT）發展，兩者匯流進化成 AIoT。請問 IoT 的主要功能不包含下列哪一項？", "opts": ["資料感測", "資料分析", "資料收集與彙整", "資料傳輸"], "ans": "資料分析"}, {"id": "2-15", "ch": "第二章", "q": "請問人工智慧（AI）部分在 AIoT 所扮演的角色與功能不含下列哪一項？", "opts": ["資料前處理", "執行機器學習演算法", "執行梯度下降的演算法", "資料傳輸與感測"], "ans": "資料傳輸與感測"}, {"id": "2-16", "ch": "第二章", "q": "AI 產業中的邊緣計算技術主要解決下列哪一項問題？", "opts": ["資料存儲", "資料傳輸頻寬和延遲", "數據清洗", "模型複雜性數據前處理"], "ans": "資料傳輸頻寬和延遲"}, {"id": "2-17", "ch": "第二章", "q": "智慧製造總稱具有資訊自感知、自決策、自執行等功能的先進製造過程、系統與模式。請問智慧製造中的關鍵技術不包含下列哪一項？", "opts": ["人工智慧", "雲端計算無線傳輸技術", "物聯網感測技術", "自然語言技術"], "ans": "自然語言技術"}, {"id": "2-18", "ch": "第二章", "q": "在圖像識別任務中，資料增強的目的是下列哪一項？", "opts": ["提高模型的推理速度", "增強模型的魯棒性", "減少模型的參數", "增加模型的容量"], "ans": "增強模型的魯棒性"}, {"id": "2-19", "ch": "第二章", "q": "下列哪一種方法最適合用於對時間序列資料進行預測？", "opts": ["卷積神經網路（CNN）", "支持向量機（SVM）", "遞迴神經網路（RNN）", "隨機森林（Random Forest）"], "ans": "遞迴神經網路（RNN）"}, {"id": "2-20", "ch": "第二章", "q": "AI產業中，下列哪一項技術最適合用來分析時序數據？", "opts": ["卷積神經網路（CNN）", "長短期記憶網路（LSTM）", "生成對抗網路（GAN）", "支持向量機（SVM）"], "ans": "長短期記憶網路（LSTM）"}, {"id": "2-21", "ch": "第二章", "q": "在自然語言處理（NLP）任務中，BERT 模型的主要創新是下列哪一項？", "opts": ["使用生成對抗網路（GAN）", "引入了雙向的 Transformer 結構", "基於卷積的文本生成", "強化學習（RL）技術"], "ans": "引入了雙向的 Transformer 結構"}, {"id": "2-22", "ch": "第二章", "q": "在 AI 應用中，下列哪一項場景最適合使用「強化學習」（RL）技術？", "opts": ["自然語言處理（NLP）和文本生成", "複雜的決策過程如遊戲 AI 或自動駕駛", "圖像分類和物體檢測", "無監督學習（Unsupervised Learning）的數據聚類"], "ans": "複雜的決策過程如遊戲 AI 或自動駕駛"}, {"id": "2-23", "ch": "第二章", "q": "在 AI 產業中，下列哪一項技術最適用在改變醫療環境的圖像診斷？", "opts": ["卷積神經網路（CNN）", "支持向量機（SVM）", "強化學習（RL）", "自然語言處理（NLP）"], "ans": "卷積神經網路（CNN）"}, {"id": "2-24", "ch": "第二章", "q": "AI 在醫療影像分析中的主要應用是下列哪一項？", "opts": ["生成醫療報告", "自動識別異常病變", "提供個性化治療建議", "減少醫生工作量"], "ans": "自動識別異常病變"}, {"id": "2-25", "ch": "第二章", "q": "在聊天機器人的設計中，下列哪一項技術最常用於理解用戶的意圖？", "opts": ["自然語言處理（NLP）", "卷積神經網路（CNN）", "隨機森林（Random Forest）", "生成對抗網路（GAN）"], "ans": "自然語言處理（NLP）"}, {"id": "2-26", "ch": "第二章", "q": "下列哪一項描述 AI 在製造業實現預測性維護的方式？", "opts": ["增加設備數量", "分析運行數據預測設備故障", "減少工人的工作時間", "提高產品的設計質量"], "ans": "分析運行數據預測設備故障"}, {"id": "2-27", "ch": "第二章", "q": "在社交媒體平台上，AI 最常用於下列哪一種功能？", "opts": ["提高用戶數", "內容推薦系統", "提升硬體的計算效能", "社交功能的設計"], "ans": "內容推薦系統"}, {"id": "2-28", "ch": "第二章", "q": "在 AI 驅動的自動化客服系統中，下列哪一種技術用於實現對用戶問題的智慧應答？", "opts": ["支持向量機（SVM）", "Transformer", "K-最近鄰（KNN）", "卷積神經網路（CNN）"], "ans": "Transformer"}, {"id": "2-29", "ch": "第二章", "q": "在 AI 中，注意力機制的主要作用是下列哪一項？", "opts": ["提高模型的可解釋性", "強調輸入序列的關鍵部分", "降低模型的複雜度", "增強資料的稀疏性"], "ans": "強調輸入序列的關鍵部分"}, {"id": "2-30", "ch": "第二章", "q": "在影像處理領域，常用於邊緣檢測的演算法是下列哪一項？", "opts": ["Canny 演算法", "K-Means 聚類", "支持向量機（SVM）", "遞迴神經網路（RNN）"], "ans": "Canny 演算法"}, {"id": "2-31", "ch": "第二章", "q": "下列哪一項為長短期記憶網路（LSTM）在時間序列預測中的表現通常優於傳統遞迴網路（RNN）的原因？", "opts": ["長短期記憶網路（LSTM）能夠有效處理長期依賴問題", "長短期記憶網路（LSTM）需要的參數更少", "長短期記憶網路（LSTM）不需要進行反向傳播", "長短期記憶網路（LSTM）適合處理靜態數據"], "ans": "長短期記憶網路（LSTM）能夠有效處理長期依賴問題"}, {"id": "2-32", "ch": "第二章", "q": "在自動駕駛技術中，激光雷達（LiDAR）數據分析的主要目的是下列哪一項？", "opts": ["增加路徑選擇", "獲取三維環境信息", "優化燃料消耗", "減少計算需求"], "ans": "獲取三維環境信息"}, {"id": "2-33", "ch": "第二章", "q": "下列哪一種 AI 技術用於透過歷史交易記錄預測股票市場的趨勢？", "opts": ["強化學習（RL）", "支持向量機（SVM）", "遞迴神經網路（RNN）", "決策樹（Decision Tree）"], "ans": "遞迴神經網路（RNN）"}, {"id": "2-34", "ch": "第二章", "q": "在影像監控系統中，深度學習的作用是下列哪一項？", "opts": ["簡化影像存儲", "及時偵測和行為分析", "降低影像保真度", "增加數據延遲"], "ans": "及時偵測和行為分析"}, {"id": "2-35", "ch": "第二章", "q": "在數據預處理中，正規化技術的主要作用是下列哪一項？", "opts": ["減少數據集的大小", "將特徵縮放到相同範圍", "忽略異常值", "僅適用於分類任務"], "ans": "將特徵縮放到相同範圍"}, {"id": "2-36", "ch": "第二章", "q": "在物流管理中，AI 優化運輸路徑為下列哪一項？", "opts": ["隨機選擇運輸路徑", "透過分析交通數據和地理信息計算最佳路徑", "減少運輸的靈活性", "僅依賴固定的運輸計畫"], "ans": "透過分析交通數據和地理信息計算最佳路徑"}, {"id": "3-01", "ch": "第三章", "q": "關於生成式 AI 的敘述，下列哪一項錯誤？", "opts": ["生成式 AI 是透過學習大量數據來產生新數據的技術", "生成式 AI 常用的技術包括生成對抗網路（GAN）、長短期記憶（LSTM）和 Transformer 模型", "生成式 AI 僅能用於生成圖像數據，無法生成文本或音頻數據", "Transformer 模型是一種在生成式 AI 中常用的深度學習架構"], "ans": "生成式 AI 僅能用於生成圖像數據，無法生成文本或音頻數據"}, {"id": "3-02", "ch": "第三章", "q": "在生成對抗網路（GAN）的訓練過程中，生成器與判別器之間關係如何影響模型的學習效果，下列哪一項描述正確？", "opts": ["生成器和判別器相互獨立工作，不會相互影響", "生成器和判別器共同工作，共同提高模型的準確性", "生成器和判別器進行對抗，生成器試圖欺騙判別器，判別器則試圖辨識數據的真偽", "判別器會向生成器提供指引，判別器與生成器會彼此交換數據"], "ans": "生成器和判別器進行對抗，生成器試圖欺騙判別器，判別器則試圖辨識數據的真偽"}, {"id": "3-03", "ch": "第三章", "q": "關於池化層的敘述，下列哪一項錯誤？", "opts": ["抓取重要特徵，去掉不重要的部分", "提升運作效能", "多採用最小池化", "控制過擬合（Overfitting）"], "ans": "多採用最小池化"}, {"id": "3-04", "ch": "第三章", "q": "下列哪一項不是分群演算法？", "opts": ["K-means 聚類", "Hierarchical", "Regress", "Density-Based"], "ans": "Regress"}, {"id": "3-05", "ch": "第三章", "q": "關於長短期記憶網路（LSTM）的敘述，下列哪一項錯誤？", "opts": ["具有長短期記憶", "藉由輸入閘、輸出閘、遺忘閘控制資料是否輸入或輸出", "解決遞迴神經網路（RNN）沒有長期記憶的問題", "無法處理連續性資料"], "ans": "無法處理連續性資料"}, {"id": "3-06", "ch": "第三章", "q": "下列哪一項為生成式 AI 在訓練過程中學習數據分佈？", "opts": ["訓練生成模型逼近數據分佈", "利用特徵提取", "運用資料增強技術", "透過卷積運算提高效率"], "ans": "訓練生成模型逼近數據分佈"}, {"id": "3-07", "ch": "第三章", "q": "下列哪一項關於生成式 AI 的敘述正確？", "opts": ["生成式 AI 強調預測準確率（Accuracy）", "Transformer 是常見生成式 AI 模型的一種", "生成式 AI 只能從已看過的資料中選擇輸出", "著名的圍棋 AI AlphaGo 使用生成式 AI 來生成候選棋步"], "ans": "Transformer 是常見生成式 AI 模型的一種"}, {"id": "3-08", "ch": "第三章", "q": "下列哪一項不是生成式 AI 的相關技術？", "opts": ["長短期記憶網路（LSTM）", "生成對抗網路（GAN）", "自然語言處理（NLP）", "一次性密碼（OTP）"], "ans": "一次性密碼（OTP）"}, {"id": "3-09", "ch": "第三章", "q": "在 CLIP 模型中，下列哪一項是生成式 AI 的目的？", "opts": ["將影像轉換為文本描述並進行檢索", "從文本生成相應的影像", "將生成輸入影像無縫顯示於真實數據", "生成人物辨察影像並進行放大"], "ans": "將影像轉換為文本描述並進行檢索"}, {"id": "3-10", "ch": "第三章", "q": "下列哪一項描述說明生成式 AI 與傳統 AI 方法有何區別？", "opts": ["傳統式 AI 更關注生成新數據，而生成式 AI 更關注數據分類", "生成式 AI 能夠生成新的數據樣本，而傳統式 AI 主要用於數據分類或回歸", "傳統式 AI 主要用於無監督學習（Unsupervised Learning），而生成式 AI 主要用於監督式學習（Supervised Learning）", "生成式 AI只適用於處理結構化數據，而傳統 AI 適用於處理非結構化數據"], "ans": "生成式 AI 能夠生成新的數據樣本，而傳統式 AI 主要用於數據分類或回歸"}, {"id": "3-11", "ch": "第三章", "q": "在生成對抗網路（GAN）中，生成器（Generator）的主要功能是哪一項？", "opts": ["判斷輸入數據是否為真實數據", "儲存並處理訓練數據", "生成類似於真實數據的假數據", "減少模型的損失函數數值"], "ans": "生成類似於真實數據的假數據"}, {"id": "3-12", "ch": "第三章", "q": "下列哪一項是常用的生成式 AI 架構？", "opts": ["卷積神經網路（CNN）", "長短期記憶網路（LSTM）", "前饋神經網路（FF）", "生成對抗網路（GAN）"], "ans": "生成對抗網路（GAN）"}, {"id": "3-13", "ch": "第三章", "q": "下列哪一項是生成對抗網路（GAN）的基本構成？", "opts": ["生成器與判別器", "編碼器與解碼器", "變分自編碼器（VAE）", "自迴歸模型"], "ans": "生成器與判別器"}, {"id": "3-14", "ch": "第三章", "q": "下列哪一項方法可以用來穩定生成對抗網路（GAN）的訓練？", "opts": ["使用較少的訓練數據", "減少判別器的層數", "使用批量正則化和調整學習率", "將生成器和判別器分開訓練"], "ans": "使用批量正則化和調整學習率"}, {"id": "3-15", "ch": "第三章", "q": "在處理影像生成任務時，下列哪一個模型結構通常更適合捕捉影像中的局部特徵？", "opts": ["Transformer", "卷積神經網路（CNN）", "圖形卷積網路（GCN）", "遞迴神經網路（RNN）"], "ans": "卷積神經網路（CNN）"}, {"id": "3-16", "ch": "第三章", "q": "請問自迴歸模型（AR）在生成數據時，是依照下列哪一項來生成？", "opts": ["隨機變量", "外部輸入", "前面的數據", "固定參數"], "ans": "前面的數據"}, {"id": "3-17", "ch": "第三章", "q": "請問自迴歸模型（AR）在生成式 AI 中的作用是下列哪一項？", "opts": ["用於生成序列數據", "用於圖像分類", "用於數據壓縮", "用於數據聚類"], "ans": "用於生成序列數據"}, {"id": "3-18", "ch": "第三章", "q": "下列哪一項不是生成對抗網路（GAN）的變體？", "opts": ["DCGAN", "CycleGAN", "StyleGAN", "DecisionGAN"], "ans": "DecisionGAN"}, {"id": "3-19", "ch": "第三章", "q": "請問 BERT 屬於 Transformer 的下列哪一項部分？", "opts": ["Encoder - 提取輸入文字特徵，並將其表示成向量形式輸出", "Decoder - 依輸入內容語意，生成適當的回應內容", "Self-attention - 一種輸入內容資訊提取機制，擅長完整提取上下文資訊", "Convolution - 一種圖片特徵提取機制，透過層層此種運算，可完整提取圖像由小至大的特徵"], "ans": "Encoder - 提取輸入文字特徵，並將其表示成向量形式輸出"}, {"id": "3-20", "ch": "第三章", "q": "下列哪一種生成式 AI 模型使用編碼器-解碼器架構來學習數據集的潛在機率分佈？", "opts": ["生成對抗網路（GAN）", "大型語言模型（Large language models）", "變分自編碼器（VAE）", "Diffusion models"], "ans": "變分自編碼器（VAE）"}, {"id": "3-21", "ch": "第三章", "q": "下列哪一個是變分自編碼器（VAE）的核心特徵？", "opts": ["使用對抗性損失來訓練", "將輸入數據映射到隱變量空間", "直接生成圖像標籤", "使用決策樹（Decision Tree）進行分類"], "ans": "將輸入數據映射到隱變量空間"}, {"id": "3-22", "ch": "第三章", "q": "下列哪一層在生成式 AI 架構中負責收集、準備和處理信息，並進行特徵提取？", "opts": ["Data processing layer", "Generative model layer", "Feedback and improvement layer", "Deployment and integration layer"], "ans": "Data processing layer"}, {"id": "3-23", "ch": "第三章", "q": "下列哪一種演算法常用於生成圖片？", "opts": ["K-means 聚類", "線性回歸", "深度森林", "自動編碼器"], "ans": "自動編碼器"}, {"id": "3-24", "ch": "第三章", "q": "在多模態技術中，下列哪一項不是實現跨模態內容理解與生成的關鍵要素？", "opts": ["融合來自不同模態的特徵表示", "利用深度學習模型處理單一模態數據", "透過注意力機制增強模型對關鍵資訊的聚焦", "建立不同模態之間的語意關聯"], "ans": "利用深度學習模型處理單一模態數據"}, {"id": "3-25", "ch": "第三章", "q": "請問在 Diffusion Model 的訓練過程中，模型主要學習的是下列哪一項？", "opts": ["如何優化損失函數以減少噪聲", "添加噪聲的過程以及去噪的反向過程", "分類不同類型的數據", "減少生成過程中的偏差"], "ans": "添加噪聲的過程以及去噪的反向過程"}, {"id": "3-26", "ch": "第三章", "q": "F1-Score 是一種評估分類模型性能的衡量指標，請問下列哪一項對於 F1-Score 的描述是正確的？", "opts": ["它是精準率與召回率的算術平均值", "它是精準率與召回率的幾何平均值", "它是精準率與召回率的加權平均值", "它是精準率與召回率的調和平均值"], "ans": "它是精準率與召回率的調和平均值"}, {"id": "3-27", "ch": "第三章", "q": "下列哪一項描述梯度消失（Vanishing Gradient）問題對生成模型的影響？", "opts": ["使生成器難以學習有用的特徵", "減少模型的計算時間", "增加生成模型的精度", "增強判別器的能力"], "ans": "使生成器難以學習有用的特徵"}, {"id": "3-28", "ch": "第三章", "q": "下列哪一項技術是用於提高生成式AI模型的訓練效率？", "opts": ["使用更深的神經網路結構", "使用小批量隨機梯度下降（Mini-batch SGD）", "減少訓練數據的多樣性", "停止模型的權重更新"], "ans": "使用小批量隨機梯度下降（Mini-batch SGD）"}, {"id": "3-29", "ch": "第三章", "q": "下列哪一項不是用於訓練生成式AI的常見技術？", "opts": ["自回歸模型（Autoregressive Models）", "變分編碼器（VAE）", "卷積神經網路（CNN）", "生成對抗網路（GAN）"], "ans": "卷積神經網路（CNN）"}, {"id": "3-30", "ch": "第三章", "q": "下列哪一項不是提升生成對抗網路（GAN）訓練穩定性的常見技術？", "opts": ["使用小批量歧視（Mini-batch Discrimination）", "應用 WGAN 的 Earth Mover 距離", "採用梯度懲罰（Gradient Penalty）", "使用大批量樣本訓練（Large-batch Training）"], "ans": "使用大批量樣本訓練（Large-batch Training）"}, {"id": "3-31", "ch": "第三章", "q": "下列哪一項不是訓練生成對抗網路（GAN）時會遇到的問題？", "opts": ["數據數量不足或品質不一", "生成器與鑑別器之間的訓練不平衡，一方過強或過弱", "鑑別器對生成器的回饋信號過於微弱，導致梯度消失", "新的輸入讓模型對舊資料產生偏差，導致災難性遺忘"], "ans": "新的輸入讓模型對舊資料產生偏差，導致災難性遺忘"}, {"id": "3-32", "ch": "第三章", "q": "當生成式AI模型的複雜度過高時，下列哪一種情況最有可能發生？", "opts": ["模型過擬合（Overfitting）訓練資料", "模型無法擬合訓練資料", "模型將更容易泛化至未見過的資料", "模型計算效率顯著提升"], "ans": "模型過擬合（Overfitting）訓練資料"}, {"id": "3-33", "ch": "第三章", "q": "在語言模型的訓練中，通常使用下列哪一種技術來防止過擬合（Overfitting）？", "opts": ["過濾", "正則化", "特徵擴展", "資料增強"], "ans": "正則化"}, {"id": "3-34", "ch": "第三章", "q": "下列哪一項關於生成式AI中模式崩潰（Mode Collapse）的敘述是正確的？", "opts": ["模式崩潰是指生成器產生出各種多樣化且符合真實分佈的樣本", "模式崩潰是指生成器產生出多樣非常真實的樣本，導致鑑別器無法區分真實與生成的數據", "模式崩潰會導致生成器集中生成一小部分特定類型的樣本，而忽略其他潛在樣本的類型", "模式崩潰表示生成器與鑑別器達到了訓練的平衡狀態，這是生成對抗網路（GAN）模型穩定訓練的結果"], "ans": "模式崩潰會導致生成器集中生成一小部分特定類型的樣本，而忽略其他潛在樣本的類型"}, {"id": "3-35", "ch": "第三章", "q": "請問變分自編碼器（VAE）的損失函數通常包含下列哪一項？", "opts": ["梯度損失和重構損失", "交叉熵損失和正則化項", "重構損失和 KL 散度", "均方誤差（MSE）和對比損失"], "ans": "重構損失和 KL 散度"}, {"id": "3-36", "ch": "第三章", "q": "在多模態生成模型中，下列哪一項不是實現多模態數據融合的主要策略？", "opts": ["將不同模態的特徵映射到共同的嵌入空間", "獨立訓練每個模態的模型，然後將結果融合", "使用多個模態感測器對多種模態數據進行聯合處理", "利用多模態數據進行端到端訓練"], "ans": "獨立訓練每個模態的模型，然後將結果融合"}, {"id": "3-37", "ch": "第三章", "q": "關於生成式AI的應用敘述，下列哪一項是錯誤的？", "opts": ["生成式AI可以應用於程式碼產生、工程、行銷、客服服務、金融等多個業務範疇", "生成式AI可以用於改善客戶體驗，例如通過聊天機器人，虛擬助理和醫療聯絡中心等功能", "生成式AI僅能在程式碼產生方面得到成效，其他應用場景如內容建立和文字摘要無法實現", "生成式AI可以加速藝術和寫作中的創意內容製作，如文字、動畫、影片和影像等"], "ans": "生成式AI僅能在程式碼產生方面得到成效，其他應用場景如內容建立和文字摘要無法實現"}, {"id": "3-38", "ch": "第三章", "q": "在法律行業中，生成式AI可以應用於多個方面，但下列哪一項不是生成式AI目前能夠實現的？", "opts": ["自動生成法律檔草稿，如合同和訴狀", "預測案件結果，基於歷史案件數據", "生成法律意見書，提供定制化法律諮詢", "完全替代人類律師進行法庭辯論和交叉審問"], "ans": "完全替代人類律師進行法庭辯論和交叉審問"}, {"id": "3-39", "ch": "第三章", "q": "生成式AI在影像後製中，主要用於下列哪一項技術？", "opts": ["自動生成特效", "提高影片壓縮效率", "深度偽造技術", "智能剪輯場景"], "ans": "深度偽造技術"}, {"id": "3-40", "ch": "第三章", "q": "下列哪一個領域常使用生成式 AI？", "opts": ["航空工程", "農利工程", "電機工程", "合成圖像"], "ans": "合成圖像"}, {"id": "3-41", "ch": "第三章", "q": "生成式 AI 雖然在多個領域取得了顯著進展，但仍存在一些限制和挑戰，下列哪一項不是現代生成式 AI 能夠實現的？", "opts": ["大量文本的語法糾錯", "流行語言的準確翻譯", "複雜情節的文本創作", "簡單文本的歸納總結"], "ans": "流行語言的準確翻譯"}, {"id": "3-42", "ch": "第三章", "q": "下列哪一項是生成式 AI 在圖像生成中的典型應用？", "opts": ["圖片壓縮", "圖像風格轉換", "圖片分類", "邊緣檢測"], "ans": "圖像風格轉換"}, {"id": "3-43", "ch": "第三章", "q": "下列哪一項是生成式 AI 在道德和法律上的一大挑戰？", "opts": ["圖像壓縮", "影片切割", "硬體容量", "侵犯隱私"], "ans": "侵犯隱私"}, {"id": "3-44", "ch": "第三章", "q": "在使用生成式 AI 時，下列哪一種行為可能涉及侵犯智慧財產權？", "opts": ["用 AI 生成的藝術作品並宣稱是自己的創作", "用 AI 生成隨機數據集進行訓練", "使用 AI 生成數學公式", "用 AI 生成個人筆記作為學習輔助工具"], "ans": "用 AI 生成的藝術作品並宣稱是自己的創作"}, {"id": "3-45", "ch": "第三章", "q": "下列哪一項並非使用生成式 AI 的正確方法？", "opts": ["生成式 AI 的答案不一定正確，需多方參考", "保持對輸出的懷疑態度再次檢查", "完全信任生成式 AI 的答案", "生成式 AI 只是輔助工具，仍須人工的再次確認"], "ans": "完全信任生成式 AI 的答案"}, {"id": "3-46", "ch": "第三章", "q": "下列哪一項關於 AI 的隱私權挑戰的敘述是錯誤的？", "opts": ["AI 系統缺乏控制和透明度，讓用戶不清楚其資料是否已被蒐集", "反覆使用資料可能導致 AI 的分析超出用戶同意的資料使用範圍", "AI 無法針對不同數據集進行組合或重新演算，因此不可能推測出特定人的身分", "資料的推斷及重新識別可能嚴重侵犯個人隱私"], "ans": "AI 無法針對不同數據集進行組合或重新演算，因此不可能推測出特定人的身分"}, {"id": "3-47", "ch": "第三章", "q": "下列哪一項最適合用來防範生成式 AI 生成人臉的深偽（Deepfake）技術？", "opts": ["增強數據隱私保護", "開發更強的反深偽技術", "禁止所有生成式 AI 相關研究", "創建更多生成式 AI 應用"], "ans": "開發更強的反深偽技術"}, {"id": "3-48", "ch": "第三章", "q": "在使用生成式 AI 進行內容創作時，下列哪一項措施對於維護輸出內容的品質和可信性最為關鍵？", "opts": ["依據預訓練模型的默認設置，不進行任何調整", "在訓練數據集中包含多樣化的樣本，以減少偏差", "忽略用戶回饋，只依據模型的自我學習", "定期對生成內容進行法律和倫理審查"], "ans": "定期對生成內容進行法律和倫理審查"}, {"id": "3-49", "ch": "第三章", "q": "下列哪一項不屬於生成式 AI？", "opts": ["ChatGPT", "Google Gemini", "DALL-E", "PowerPoint"], "ans": "PowerPoint"}, {"id": "3-50", "ch": "第三章", "q": "使用者可以透過下列哪一項控制 ChatGPT、Midjourney 生成適當的內容？", "opts": ["Prompt", "Temperature", "Message", "Content"], "ans": "Prompt"}, {"id": "3-51", "ch": "第三章", "q": "在 GPT 系列模型中，對於生成長文本來說，下列哪一項技術最不可能帶來顯著改善？", "opts": ["增加模型的參數數量", "增加訓練資料的多樣性", "提高輸入文本的上下文窗口大小", "降低模型的層數"], "ans": "降低模型的層數"}, {"id": "3-52", "ch": "第三章", "q": "請問 OpenAI CLIP 的功能可以做到以下哪一項？", "opts": ["依文字生成圖片", "將輸入圖片分類", "讓影片聲音變好", "將圖像轉成影片"], "ans": "將輸入圖片分類"}, {"id": "3-53", "ch": "第三章", "q": "關於常見的生成式 AI 技術與生成類型對應，下列哪一項錯誤？", "opts": ["StyleGAN - 提供多種生成工具，用於創建影片、動畫、影像效果等", "LLaMA - 可用於生成自然語言文本，包括文章、摘要、對話、翻譯、問答系統等", "DALL-E - 將文本描述轉換為圖像，可生成各種類型的圖像", "MuseNet - 用於生成多種風格和樂器的音樂作品"], "ans": "StyleGAN - 提供多種生成工具，用於創建影片、動畫、影像效果等"}, {"id": "3-54", "ch": "第三章", "q": "在使用生成對抗網路（GAN）進行圖像生成時，下列哪一個工具或框架最適合用來快速建構和訓練生成對抗網路（GAN）模型，並且提供了豐富的高階 API 支持？", "opts": ["PyTorch", "TensorFlow", "Keras", "Scikit-learn"], "ans": "Keras"}];
+    const EXAM_SIZE = 50;
+    const EXAM_SECONDS = 40 * 60;
+    const LETTERS = ["A", "B", "C", "D"];
+
+    let examQuestions = [];
+    let userAnswers = {};
+    let currentIndex = 0;
+    let remainingSeconds = EXAM_SECONDS;
+    let timerInterval = null;
+    let isPaused = false;
+    let isSubmitted = false;
+
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function startNewExam() {
+      const picked = shuffle(QUESTION_BANK).slice(0, EXAM_SIZE);
+      examQuestions = picked.map((item) => {
+        const shuffledOpts = shuffle(item.opts);
+        const correctIdx = shuffledOpts.indexOf(item.ans);
+        return { ...item, shuffledOpts, correctIdx };
+      });
+      userAnswers = {};
+      currentIndex = 0;
+      remainingSeconds = EXAM_SECONDS;
+      isPaused = false;
+      isSubmitted = false;
+
+      document.getElementById("pauseBtn").textContent = "暫停";
+      document.getElementById("pauseBtn").classList.remove("hidden");
+      document.getElementById("examView").classList.remove("hidden");
+      document.getElementById("resultView").classList.add("hidden");
+      closeSubmitModal();
+      closeSidebar();
+
+      renderNumberGrid();
+      renderQuestion();
+      startTimer();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        if (isPaused || isSubmitted) return;
+        remainingSeconds--;
+        updateTimerDisplay();
+        if (remainingSeconds <= 0) {
+          clearInterval(timerInterval);
+          submitExam(true);
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(Math.max(0, remainingSeconds) / 60);
+      const secs = Math.max(0, remainingSeconds) % 60;
+      document.getElementById("timerText").textContent =
+        String(mins).padStart(2, "0") + ":" + String(secs).padStart(2, "0");
+      const box = document.getElementById("timerBox");
+      if (remainingSeconds <= 300 && !isSubmitted) {
+        box.classList.add("urgent");
+      } else {
+        box.classList.remove("urgent");
+      }
+    }
+
+    function togglePause() {
+      if (isSubmitted) return;
+      isPaused = !isPaused;
+      document.getElementById("pauseBtn").textContent = isPaused ? "繼續" : "暫停";
+      document.getElementById("questionText").textContent = isPaused
+        ? "測驗已暫停，點擊右上角「繼續」恢復作答。"
+        : examQuestions[currentIndex].q;
+      document.getElementById("optionsList").style.opacity = isPaused ? "0.2" : "1";
+      document.getElementById("optionsList").style.pointerEvents = isPaused ? "none" : "auto";
+    }
+
+    function renderQuestion() {
+      const item = examQuestions[currentIndex];
+      const answeredTotal = Object.keys(userAnswers).length;
+      document.getElementById("qProgress").textContent = `第 ${currentIndex + 1} / ${EXAM_SIZE} 題`;
+      document.getElementById("qChapter").textContent = item.ch;
+      document.getElementById("qOrigId").textContent = `原題號：${item.id}`;
+      document.getElementById("answeredCount").textContent = `已作答：${answeredTotal} / ${EXAM_SIZE} 題`;
+      document.getElementById("questionText").textContent = isPaused
+        ? "測驗已暫停，點擊右上角「繼續」恢復作答。"
+        : item.q;
+
+      const optionsEl = document.getElementById("optionsList");
+      optionsEl.innerHTML = "";
+      item.shuffledOpts.forEach((optText, idx) => {
+        const div = document.createElement("div");
+        div.className = "option-item" + (userAnswers[currentIndex] === idx ? " selected" : "");
+        div.onclick = () => selectOption(idx);
+        div.innerHTML = `<span class="option-prefix">(${LETTERS[idx]})</span><span>${optText}</span>`;
+        optionsEl.appendChild(div);
+      });
+
+      document.getElementById("prevBtn").disabled = currentIndex === 0;
+      document.getElementById("nextBtn").disabled = currentIndex === EXAM_SIZE - 1;
+      updateGridHighlight();
+    }
+
+    function selectOption(optIdx) {
+      if (isPaused || isSubmitted) return;
+      userAnswers[currentIndex] = optIdx;
+      renderQuestion();
+      renderNumberGrid();
+    }
+
+    function clearCurrentAnswer() {
+      if (isPaused || isSubmitted) return;
+      delete userAnswers[currentIndex];
+      renderQuestion();
+      renderNumberGrid();
+    }
+
+    function goQuestion(idx) {
+      if (idx < 0 || idx >= EXAM_SIZE) return;
+      currentIndex = idx;
+      renderQuestion();
+      closeSidebar();
+    }
+
+    function renderNumberGrid() {
+      const grid = document.getElementById("numberGrid");
+      grid.innerHTML = "";
+      for (let i = 0; i < EXAM_SIZE; i++) {
+        const btn = document.createElement("button");
+        btn.className = "num-btn" +
+          (userAnswers[i] !== undefined ? " answered" : "") +
+          (i === currentIndex ? " active" : "");
+        btn.textContent = i + 1;
+        btn.onclick = () => goQuestion(i);
+        grid.appendChild(btn);
+      }
+    }
+
+    function updateGridHighlight() {
+      const buttons = document.querySelectorAll("#numberGrid .num-btn");
+      buttons.forEach((btn, i) => {
+        btn.classList.toggle("active", i === currentIndex);
+        btn.classList.toggle("answered", userAnswers[i] !== undefined);
+      });
+    }
+
+    function openSidebar() { document.getElementById("sidebar").classList.add("open"); }
+    function closeSidebar() { document.getElementById("sidebar").classList.remove("open"); }
+
+    function openSubmitModal() {
+      const answered = Object.keys(userAnswers).length;
+      const unans = EXAM_SIZE - answered;
+      document.getElementById("submitSummary").textContent =
+        unans > 0
+          ? `你目前已完成 ${answered} 題，尚有 ${unans} 題未作答。交卷後將立即計算成績並公布所有題目的正確答案。`
+          : `你已完成全部 ${EXAM_SIZE} 題！交卷後將立即計算成績並公布所有題目的正確答案。`;
+      document.getElementById("submitModal").classList.remove("hidden");
+    }
+
+    function closeSubmitModal() { document.getElementById("submitModal").classList.add("hidden"); }
+
+    function confirmReset() {
+      if (confirm("確定要放棄目前進度並重新隨機抽取 50 題嗎？")) {
+        startNewExam();
+      }
+    }
+
+    function submitExam(autoTimeUp = false) {
+      isSubmitted = true;
+      clearInterval(timerInterval);
+      closeSubmitModal();
+      closeSidebar();
+      document.getElementById("pauseBtn").classList.add("hidden");
+
+      let correct = 0, wrong = 0, blank = 0;
+      examQuestions.forEach((q, idx) => {
+        const u = userAnswers[idx];
+        if (u === undefined) blank++;
+        else if (u === q.correctIdx) correct++;
+        else wrong++;
+      });
+
+      const score = correct * 2;
+      const passed = score >= 70;
+
+      document.getElementById("examView").classList.add("hidden");
+      document.getElementById("resultView").classList.remove("hidden");
+
+      const banner = document.getElementById("scoreBanner");
+      banner.className = "score-banner " + (passed ? "pass" : "fail");
+      document.getElementById("passStatus").textContent =
+        (autoTimeUp ? "時間到自動交卷 · " : "") + (passed ? "🎉 恭喜通過及格標準！" : "未達 70 分及格標準，再接再厲！");
+      document.getElementById("scoreBig").textContent = `${score} / 100 分`;
+
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statBlank").textContent = blank;
+
+      renderReview("all");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderReview(mode) {
+      document.getElementById("filterAllBtn").className = "btn btn-sm " + (mode === "all" ? "btn-primary" : "");
+      document.getElementById("filterWrongBtn").className = "btn btn-sm " + (mode === "wrong" ? "btn-primary" : "");
+
+      const listEl = document.getElementById("reviewList");
+      listEl.innerHTML = "";
+
+      examQuestions.forEach((q, idx) => {
+        const u = userAnswers[idx];
+        const isCorrect = u === q.correctIdx;
+        if (mode === "wrong" && isCorrect) return;
+
+        const card = document.createElement("div");
+        card.className = "review-card " + (isCorrect ? "correct" : "wrong");
+
+        const userText = u === undefined ? "未作答" : `(${LETTERS[u]}) ${q.shuffledOpts[u]}`;
+        const correctText = `(${LETTERS[q.correctIdx]}) ${q.shuffledOpts[q.correctIdx]}`;
+
+        card.innerHTML = `
+          <div style="margin-bottom:6px;">
+            <span class="ans-tag ${isCorrect ? "ok" : "no"}">${isCorrect ? "答對" : (u === undefined ? "未答" : "答錯")}</span>
+            <strong>第 ${idx + 1} 題</strong>
+            <span style="color:var(--muted); font-size:0.82rem; margin-left:6px;">[${q.ch} · 原題號 ${q.id}]</span>
+          </div>
+          <div style="font-weight:600; margin-bottom:8px;">${q.q}</div>
+          <div style="font-size:0.9rem; margin-bottom:4px;">你的選擇：<strong style="color:${isCorrect ? "var(--success)" : "var(--danger)"}">${userText}</strong></div>
+          <div style="font-size:0.9rem; color:var(--success);">正確答案：<strong>${correctText}</strong></div>
+        `;
+        listEl.appendChild(card);
+      });
+
+      if (!listEl.innerHTML) {
+        listEl.innerHTML = `<p style="text-align:center; color:var(--muted); padding:20px;">太強了！本次測驗沒有錯題或未答題。</p>`;
+      }
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      try {
+        startNewExam();
+      } catch (err) {
+        document.body.innerHTML = `<div style="padding:20px;color:red;">載入失敗：${err.message}</div>`;
+      }
+    });
+  </script>
+</body>
+</html>
